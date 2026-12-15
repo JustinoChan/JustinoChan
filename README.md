@@ -14,7 +14,7 @@
 
 ## General Introduction
 
-Hi, I am Justin, a software engineer based in Brentwood, California. I graduated from the University of California, Irvine in March 2025 with a B.S. in Software Engineering, and I like building software that connects practical product work with deep technical systems.
+Hi, I am Justin, a software engineer. I graduated from the University of California, Irvine in March 2025 with a B.S. in Software Engineering, and I like building software that connects practical product work with deep technical systems.
 
 My work spans full-stack web applications, search and information retrieval, database-backed products, and AI systems. As of now my focus is split across two projects: **[AscensionAI](https://justinochan.github.io/AscensionAI/)**, a reinforcement learning project that trains an autonomous agent to play Slay the Spire — it began on the live game (behavior cloning + PPO) and pivoted to a fast headless C++ simulator, where search-based combat plus a diagnose-first macro stack produced the project's first winning agents; and the **[Job Application Agent](https://github.com/JustinoChan/Job-Application-Agent)**, a truth-constrained, proactive job-hunting agent that scrapes postings on a schedule, scores fit against my real experience, and on demand tailors resumes and cover letters that are audited against source-of-truth data so the system cannot fabricate experience.
 
@@ -173,6 +173,3 @@ I keep the profile README static on purpose: no third-party stats images, no fra
 I am open to software engineering opportunities, collaboration, and technical conversations.
 
 - Email: [justinochan16@gmail.com](mailto:justinochan16@gmail.com)
-- GitHub: [github.com/JustinoChan](https://github.com/JustinoChan)
-- Portfolio: [justinchan.dev](https://justinchan.dev)
-- AscensionAI: [justinochan.github.io/AscensionAI](https://justinochan.github.io/AscensionAI/)
